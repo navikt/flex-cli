@@ -33,7 +33,7 @@
         "bun-types": "^1.4.5",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-prettier": "^5.5.7",
-        "globals": "^17.13.0",
+        "globals": "^17.15.0",
         "prettier": "^3.10.1",
         "typescript-eslint": "^8.74.0"
     },
