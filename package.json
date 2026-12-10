@@ -18,7 +18,7 @@
         "dotenv": "^18.0.10",
         "eslint": "10.15.0",
         "libsodium-wrappers": "^0.8.4",
-        "octokit": "^5.0.5",
+        "octokit": "^5.0.7",
         "prompts": "^2.4.2",
         "remeda": "^2.62.4",
         "typescript": "6.0.3",
