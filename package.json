@@ -23,7 +23,7 @@
         "remeda": "^2.62.4",
         "typescript": "6.0.3",
         "yaml": "^2.9.1",
-        "yargs": "^18.2.0"
+        "yargs": "^18.2.1"
     },
     "devDependencies": {
         "@navikt/tsm-prettier": "^2.0.1",
