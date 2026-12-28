@@ -1,2 +1,2 @@
 [install]
-minimumReleaseAge = 604800  # 7 dager
+minimumReleaseAge = 259200  # 3 dager, må matche cooldown i .github/dependabot.yml
